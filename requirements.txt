@@ -1,0 +1,5 @@
+# Installed into the Windows embeddable Python runtime by the Windows build workflow.
+faster-whisper>=1.1.1
+numpy>=1.26,<2
+nvidia-cublas-cu12>=12.4
+nvidia-cudnn-cu12>=9.1,<10
